@@ -45,16 +45,6 @@ Durante o desenvolvimento deste projeto, pratiquei:
 
 ---
 
-## 📂 Estrutura do projeto
-
-├── css/
-│ ├── main.css
-│ └── style.css
-├── js/
-│ └── index.js
-├── index.html
-└── README.md
-
 ## 📸 Preview
 
 ![Preview do Projeto](./preview.jpg)
